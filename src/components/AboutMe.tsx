@@ -39,7 +39,7 @@ export function AboutMe() {
             Engineering Scalable Systems with Clean Architecture.
           </h2>
           <p className={styles.subtitle}>
-            {SEO.JOB_TITLE} focused on building production-ready modern web applications. I specialize in designing structured REST APIs, optimizing database performance, and crafting resilient software with long-term maintainability in mind.
+            {SEO.JOB_TITLE} currently interning at Greamio Technologies Pvt. Ltd., building responsive full-stack experiences and integrating APIs. I focus on performance, thoughtful user experience, and reliable software, while exploring AWS cloud services and cost optimisation.
           </p>
         </div>
       </Reveal>

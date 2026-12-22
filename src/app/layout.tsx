@@ -40,6 +40,10 @@ export const metadata: Metadata = {
     SEO.PERSON_NAME,
     `${SEO.PERSON_NAME} Portfolio`,
     `${SEO.PERSON_NAME} ${SEO.JOB_TITLE}`,
+    `${SEO.PERSON_NAME} Greamio Technologies`,
+    `${SEO.PERSON_NAME} Greamio Technologies Pvt. Ltd.`,
+    `${SEO.PERSON_NAME} Full Stack Developer Intern`,
+    "Greamio Technologies Full Stack Developer Intern Nagpur",
     `${SEO.PERSON_NAME} Zashly`,
     `${SEO.PERSON_NAME} Zashio`,
     `${SEO.PERSON_NAME} Zashub`,
@@ -157,7 +161,7 @@ const jsonLd = {
       "@id": `${SEO.SITE_URL}/#person`,
       name: SEO.PERSON_NAME,
       jobTitle: SEO.JOB_TITLE,
-      description: `${SEO.JOB_TITLE} specializing in React.js, Node.js, MongoDB, PostgreSQL, TypeScript, and Python. Based in ${SEO.LOCATION.locality}, ${SEO.LOCATION.region}, ${SEO.LOCATION.country}.`,
+      description: `${SEO.PERSON_NAME} is a Full Stack Developer Intern at Greamio Technologies Pvt. Ltd. in Nagpur, Maharashtra, India, specializing in modern web development, responsive interfaces, API integrations, and AWS cloud services.`,
       url: SEO.SITE_URL,
       image: {
         "@type": "ImageObject",
@@ -198,6 +202,16 @@ const jsonLd = {
           name: SEO.LOCATION.locality,
         },
         skills: SEO.KNOWS_ABOUT.join(", "),
+      },
+      worksFor: {
+        "@type": "Organization",
+        name: "Greamio Technologies Pvt. Ltd.",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Nagpur",
+          addressRegion: "Maharashtra",
+          addressCountry: "IN",
+        },
       },
       creator: [
         { "@id": `${SEO.SITE_URL}/#zashly` },

@@ -16,8 +16,23 @@ export interface EngineeringMilestone {
 
 export const journeyMilestones: EngineeringMilestone[] = [
   {
+    id: "greamio-internship",
+    stageBadge: "01 / CURRENT",
+    stageTitle: "Full Stack Development Internship",
+    role: "Full Stack Developer Intern",
+    company: "Greamio Technologies Pvt. Ltd.",
+    timeline: "December 2026 – Present · Nagpur, Maharashtra · On-site",
+    badgeLabel: "Internship · Currently Working",
+    problem: "Contributing to real-world full-stack web development projects and delivering polished experiences for users.",
+    solution: "Building responsive, modern interfaces and integrating APIs across professional projects.",
+    engineeringDecision: "Improving performance, responsiveness, and usability while exploring AWS services and cloud cost optimisation.",
+    outcome: "Collaborating with the development team to ship professional project work and grow practical cloud engineering skills.",
+    techStack: ["Full Stack Development", "Responsive UI", "API Integration", "AWS", "Performance"],
+    type: "work"
+  },
+  {
     id: "internship",
-    stageBadge: "01 / LEARN",
+    stageBadge: "02 / LEARN",
     stageTitle: "Production Internship",
     role: "MERN Stack Developer Intern",
     company: "Unified Mentor",
@@ -32,7 +47,7 @@ export const journeyMilestones: EngineeringMilestone[] = [
   },
   {
     id: "education",
-    stageBadge: "02 / FOUNDATION",
+    stageBadge: "03 / FOUNDATION",
     stageTitle: "Computer Science Engineering",
     role: "B.Tech in Computer Science & Engineering",
     company: "G H Raisoni University, Amravati",
