@@ -24,31 +24,19 @@ const NAV_ITEMS: NavItem[] = [
 export function GlobalHeader() {
   const pathname = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
-  const [isHidden, setIsHidden] = useState(false);
-  const [lastScrollY, setLastScrollY] = useState(0);
   const [activeSection, setActiveSection] = useState<string>('');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
-  // Scroll listener for sticky compact transition and hide/show on scroll
+  // Keep the floating header's appearance in sync with page scroll.
   useEffect(() => {
     const handleScroll = () => {
-      const currentScrollY = window.scrollY;
-      
-      setIsScrolled(currentScrollY > 20);
-
-      // Hide on rapid scroll down, show immediately on scroll up
-      if (currentScrollY > lastScrollY && currentScrollY > 120) {
-        setIsHidden(true);
-      } else if (currentScrollY < lastScrollY) {
-        setIsHidden(false);
-      }
-
-      setLastScrollY(currentScrollY);
+      setIsScrolled(window.scrollY > 20);
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
-  }, [lastScrollY]);
+  }, []);
 
   // Active section observer on homepage
   useEffect(() => {
@@ -107,7 +95,7 @@ export function GlobalHeader() {
   return (
     <>
       <header 
-        className={`${styles.header} ${isScrolled ? styles.scrolled : ''} ${isHidden ? styles.hidden : ''}`}
+        className={`${styles.header} ${isScrolled ? styles.scrolled : ''}`}
         role="banner"
       >
         <div className={styles.container}>
